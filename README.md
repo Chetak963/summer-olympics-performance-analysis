@@ -4,7 +4,8 @@ An end-to-end analysis of Summer Olympic medal results from **1976 to 2008** (12
 
 The project covers data cleaning, exploratory analysis, SQL analysis and interactive dashboards.
 
-![Olympics Dashboard](images/dashboard.png)
+![Olympics Dashboard](images/dashboard_athlete_records.png)
+![Olympics Dashboard](images/dashboard_medals_awarded.png)
 
 ---
 
